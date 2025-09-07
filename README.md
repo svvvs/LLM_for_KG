@@ -10,3 +10,4 @@
 * https://github.com/rutgerswiselab/KG-LLM
 * https://github.com/abirharrasse/LLM-Powered-Knowledge-Graphs-for-Question-Answering
 * https://github.com/LuisPoloBautista/knowledge-graph-construction-LLMs-metrics
+* https://github.com/HKUST-KnowComp/AutoSchemaKG
